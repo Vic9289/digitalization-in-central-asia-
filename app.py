@@ -13,7 +13,7 @@ central_asia = pl.read_csv("central_asia_cleaned.csv")
 analysis = {
     "1.intro": """After the collapse of the Soviet Union in 1991, Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, and Uzbekistan developed into more distinct states through changes in politics and their economies. Over the last 25 years (2000–2025), Central Asia has experienced a period of technological advancement in which all five countries have promoted digital development, but the rates at which countries have increased internet availability vary throughout the region. (Article 1)
 
-While increased internet accessibility brings many positive benefits, such as improved communication, the spread of knowledge, and self-expression, it also provides governments with a means of control. Central Asian governments have different mechanisms, including limited participation, outputs legitimation, regime discourse, and targeted repression. (Article 4) My question in this project is whether the recent increase in technology, specifically internet access, has been accompanied by greater or lesser freedom of online expression.
+While increased internet accessibility brings many positive benefits, such as improved communication, the spread of knowledge, and self-expression, it also provides governments with a means of control. Central Asian governments have different mechanisms of control, including limited participation, outputs legitimation, regime discourse, and targeted repression. (Article 4) My question in this project is whether the recent increase in technology, specifically internet access, has been accompanied by greater or lesser freedom of online expression.
 
 My project will look at the relationship between internet access and digital government control from 2000 to 2025 using data from the World Bank and the Digital Society Project. (Datasets 1–4) The Digital Society Project dataset was developed specifically to allow systematic comparisons of online political activity across countries, making it suitable for this analysis. (Article 3) Through graphs and visualizations, I will examine whether increased internet access has been accompanied by greater freedom of online expression across the five Central Asian countries: Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, and Uzbekistan.""",
 
@@ -23,7 +23,7 @@ My project will look at the relationship between internet access and digital gov
 
     "2.2": """This visualization measures mobile cellular subscriptions per 100 people. The overall growth shows the increase of mobile connectivity across the region, allowing for increased communication and information spread.""",
 
-    "2.3": """This visualization measures fixed broadband subscriptions per 100 people. These differences demonstrate that digital development has not followed a uniform trajectory across Central Asia. While Kazakhstan was an early leader in digital connectivity, Uzbekistan has experienced particularly significant recent growth in broadband infrastructure.""",
+    "2.3": """This visualization measures fixed broadband subscriptions per 100 people. These differences demonstrate that digital development has not followed a uniform trajectory across Central Asia. While Kazakhstan was an early leader in digital connectivity, Uzbekistan has experienced significant recent growth in broadband infrastructure.""",
 
     "2.takeaway": """All of the graphs show increased digital development throughout Central Asia, but increased technological access does not imply whether citizens have greater freedom to express themselves online.""",
 
@@ -39,7 +39,7 @@ A score of zero does not imply the absence of censorship.""",
 
     "3.1": """This score measures how frequently governments restrict access to websites containing political information.
 
-Between 2000 and 2025, Kazakhstan, Tajikistan, Turkmenistan, and Kyrgyzstan experienced overall declines in their internet filtering scores, while Turkmenistan experienced very restrictive internet filtering, reaching a score of approximately -3.09 in 2025.
+Between 2000 and 2025, Kazakhstan, Tajikistan, Turkmenistan, and Kyrgyzstan had overall declines in their internet filtering scores, while Turkmenistan had very restrictive internet filtering, reaching a score of approximately -3.09 in 2025.
 
 On the other hand, Uzbekistan experienced improvements in its filtering score after 2016, while also having growth in internet accessibility. This tells us that the changes in digital censorship are not the same throughout Central Asia.""",
 
@@ -73,7 +73,7 @@ On the other hand, Uzbekistan shows a positive relationship overall. This tells 
 
 This connects to the ideas that governments can allow citizens to have greater access to online platforms while still monitoring their activities to maintain political control (Article 4).""",
 
-    "4.4": """This table uses Pearson correlation coefficients to measure the relationship between internet usage and the four DSP scores. Negative correlations imply that increased internet access is associated with increased government restrictions.
+    "4.4": """This table uses Pearson correlation coefficients to measure the relationship between internet usage and the four Digital Society Project scores. Negative correlations imply that increased internet access is associated with increased government restrictions.
 
 Of the 20 correlations, 16 of them are negative. Uzbekistan has the most positive correlations, highlighting how the relationship between internet access and digital control is very different across the five countries.""",
 
@@ -97,7 +97,7 @@ Kyrgyzstan is also interesting because, despite having relatively high scores co
 
     "6.conclusion": """My project's goal was to see whether increased internet accessibility in Central Asia has been accompanied by changes in freedom of online expression, and how this relationship varied across Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, and Uzbekistan.
 
-The graphs show that digital access has increased greatly since 2000 in Central Asia, but this growth has not necessarily been met with increases in digital freedom. The correlation table highlights a predominantly negative relationship between internet usage and Digital Society Project scores, which suggests that increased access has often coincided with increased government restrictions.
+The graphs show that digital access has increased greatly since 2000 in Central Asia, but this growth has not really been met with increases in digital freedom. The correlation table highlights a mainly negative relationship between internet usage and Digital Society Project scores, which suggests that increased access has often coincided with increased government restrictions.
 
 While this trend generally applies across the Central Asian countries I analyzed, it varies between the five. Kyrgyzstan historically had a comparatively less regulated digital environment but has seen large increases in government monitoring and censorship. (Article 5) Uzbekistan shows a contrasting pattern in which increased access to digital media has coincided with improvements in some indicators of government restrictions.
 
@@ -188,7 +188,7 @@ if page in ("Full report", sections[1]):
 if page in ("Full report", sections[2]):
     st.header('3. Changes in Digital Censorship')
     show_analysis("3.intro")
-    st.subheader("Understanding the Digital Society Project Scores")
+    st.subheader("What are the Digital Society Project scores, and what do they mean?")
     show_analysis("3.scores")
 
     st.subheader('3.1 Internet Filters')
@@ -417,23 +417,23 @@ if page in ("Full report", sections[6]):
     st.markdown("""### Scholarly sources
 
 **Article 1**  
-Muratbekova, Albina. “Digitalization in Central Asia: Progress and Potential.” *Digital Diplomacy in the OSCE Region: From Theory to Practice*, edited by Erman Akıllı, Burak Güneş, and Oğuz Güner, Springer, 2024, pp. 33–44.  
+Muratbekova, Albina. “Digitalization in Central Asia: Progress and Potential.” *Digital Diplomacy in the OSCE Region: From Theory to Practice*, edited by Erman Akıllı, Burak Güneş, and Oğuz Güner, Springer, 2024.  
 [https://doi.org/10.1007/978-3-031-50966-7_4](https://doi.org/10.1007/978-3-031-50966-7_4)
 
 **Article 2**  
-Knox, Colin, and Bakhytzhan Kurmanov. “Variegated Digital State Repression in Central Asia.” *Swiss Political Science Review*, vol. 31, no. 3, 2025, pp. 389–405.  
+Knox, Colin, and Bakhytzhan Kurmanov. “Variegated Digital State Repression in Central Asia.” *Swiss Political Science Review*, vol. 31, no. 3, 2025.  
 [https://doi.org/10.1111/spsr.12644](https://doi.org/10.1111/spsr.12644)
 
 **Article 3**  
-Mechkova, Valeriya, et al. “Measuring Online Political Activity: Introducing the Digital Society Project Dataset.” *Journal of Information Technology & Politics*, vol. 22, no. 3, 2025, pp. 279–295.  
+Mechkova, Valeriya, et al. “Measuring Online Political Activity: Introducing the Digital Society Project Dataset.” *Journal of Information Technology & Politics*, vol. 22, no. 3, 2025.  
 [https://doi.org/10.1080/19331681.2024.2350495](https://doi.org/10.1080/19331681.2024.2350495)
 
 **Article 4**  
-Kurmanov, Bakhytzhan, and Colin Knox. “Digital Activism and Authoritarian Legitimation in Post-Soviet Central Asia.” *The Information Society*, vol. 40, no. 5, 2024, pp. 343–360.  
+Kurmanov, Bakhytzhan, and Colin Knox. “Digital Activism and Authoritarian Legitimation in Post-Soviet Central Asia.” *The Information Society*, vol. 40, no. 5, 2024.  
 [https://doi.org/10.1080/01972243.2024.2374714](https://doi.org/10.1080/01972243.2024.2374714)
 
 **Article 5**  
-Srinivasan, Ramesh, and Adam Fish. “Internet Authorship: Social and Political Implications within Kyrgyzstan.” *Journal of Computer-Mediated Communication*, vol. 14, no. 3, 2009, pp. 559–580.  
+Srinivasan, Ramesh, and Adam Fish. “Internet Authorship: Social and Political Implications within Kyrgyzstan.” *Journal of Computer-Mediated Communication*, vol. 14, no. 3, 2009.  
 [https://doi.org/10.1111/j.1083-6101.2009.01453.x](https://doi.org/10.1111/j.1083-6101.2009.01453.x)
 
 ### Data sources and documentation
